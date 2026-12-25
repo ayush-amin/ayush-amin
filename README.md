@@ -1,25 +1,27 @@
-# 💫 About Me:
-I build **applied AI systems on top of real backend engineering** — most of my recent work has been on LLM-powered services that run in production rather than in a notebook.<br><br>Day to day that means **multi-agent orchestration**: services that take a user's message, use an LLM to plan which tools and downstream services to call, execute them, and stream a grounded answer back. Around that I've worked on **RAG pipelines** over real documents, **natural-language query layers** that translate a question into a structured query against live data, **agentic tool/capability interfaces (MCP-style)**, and **recommendation services**. The parts I care about are the unglamorous ones — grounding, context handling, evaluation, latency, and what the system does when the model is wrong.<br><br>None of that holds up without the backend underneath it, which is the other half of my work: **Go** and **Python/FastAPI** services built on clean architecture, REST and gRPC APIs, **PostgreSQL, Redis, Kafka, Docker** and cloud deployments — concurrency, streaming, and long-running workloads included. Go is where I've gone deepest on performance and concurrent design.<br><br>I've also completed internships covering backend integration, testing, automation, cloud deployment, and documentation, which showed me how real teams ship and maintain software.<br><br>Driven by curiosity, I like learning systems from the ground up — currently working through transformer internals and system design fundamentals, and writing them up as I go.
+# Hi, I'm Ayush
 
+I like taking AI from "works in a demo" to "works for real users."
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayush-amin/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ayushnamin@gmail.com) 
+By day I'm an AI Engineer at TIFIN, building assistants people use on mobile, web and WhatsApp. Outside work I build things from scratch to see how they work.
 
-# 💻 Tech Stack:
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Elasticsearch](https://img.shields.io/badge/elasticsearch-%230377CC.svg?style=for-the-badge&logo=elasticsearch&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![PNPM](https://img.shields.io/badge/pnpm-%234a4a4a.svg?style=for-the-badge&logo=pnpm&logoColor=f69220) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Selenium](https://img.shields.io/badge/-selenium-%43B02A?style=for-the-badge&logo=selenium&logoColor=white)
-# 📊 GitHub Stats:
-<div align="center">
+### Recent work
 
-<img alt="Profile overview" width="88%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ayush-amin&theme=github_dark" />
+- Added reranking so search can tell near-identical names apart
+- Cut dead-end replies from 17 to 0 on a replay of 235 failed questions
+- Took self-hosted generation from about 57 to 156 tokens per second on one server
 
-<img alt="Contribution streak" width="60%" src="https://streak-stats.demolab.com?user=ayush-amin&hide_border=true&background=0D1117&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&currStreakLabel=58A6FF&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" />
+### Projects
 
-<img alt="Top languages by repo" width="43%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ayush-amin&theme=github_dark" />
-&nbsp;&nbsp;
-<img alt="Most productive hours" width="43%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ayush-amin&theme=github_dark&utcOffset=5.5" />
+- **[AI-Research](https://github.com/ayush-amin/AI-Research)**: a multi-agent system on local models that turns one question into an evidence-backed report. Go, Python, FastAPI, Redis, ChromaDB, Ollama.
+- **[ai-agent-patterns](https://github.com/ayush-amin/ai-agent-patterns)**: tool use, reflection, planning and multi-agent patterns in Python.
+- **[bittorrent](https://github.com/ayush-amin/bittorrent)**: a BitTorrent client library and CLI, written from scratch in Go.
 
-</div>
+### Stack
 
----
+**AI:** RAG, reranking, evals, vLLM, LangGraph, LangChain  
+**Backend:** Python, FastAPI, Go, Elasticsearch, Redis, PostgreSQL  
+**Infra:** Docker, Google Cloud
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/ayush-amin/) · [Portfolio](https://ayushamin-portfolio.vercel.app/) · [ayushnamin@gmail.com](mailto:ayushnamin@gmail.com)
